@@ -1,3 +1,3 @@
 * [How Hivesigner Works?](https://github.com/ledgerconnect/hivesigner/wiki/How-Hivesigner-Works%3F)
 * [How OAuth2 Work?](https://github.com/ledgerconnect/hivesigner/wiki/OAuth-2)
-* [Libraries](https://github.com/ledgerconnect/hivesigner/wiki/Libraries)
+* [Hivesigner Libraries](https://github.com/ledgerconnect/hivesigner/wiki/Libraries)
