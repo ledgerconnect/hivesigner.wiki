@@ -103,4 +103,8 @@ Below simple code makes sure that `access_token` is indeed signed by user. And c
 
 This combined with Imagehoster verification is perfect combination of security you can get in your app to serve user specific pages like drafts, bookmarks, images, etc.
 
+## Login without authority
+
+There are some cases where you don't need posting authority from your users on your app. Couple examples are https://hivesearcher.com and https://openhive.chat where use case and actions are off-chain, no on-chain operations. Hivesearcher and Openhive.chat authorizes/logins Hive user and allows them to use their application with Hive account, without any chain operations. This is perfect use case for off-chain applications. In essence, make any web2.0 application web3.0 by using blockchain for authentication.
+
 Try them out and let us know if you are able to secure your apps to the best of your ability to make sure user related data is not affect by malicious actors.
